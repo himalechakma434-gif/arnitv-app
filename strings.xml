@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARNI TV</string>
+    <!-- আপনার সাইটের ঠিকানা এখানে বদলান -->
+    <string name="site_url">https://cosmic-tarsier-a34a59.netlify.app</string>
+</resources>
